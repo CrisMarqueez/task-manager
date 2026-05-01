@@ -1,0 +1,33 @@
+**/node_modules/
+
+**/bin/
+**/obj/
+
+**/dist/
+**/dist-ssr/
+**/.vite/
+
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# .NET / Visual Studio generated files
+.vs/
+*.user
+*.suo
+*.rsuser
+*.cache
+*.log
+
+# Test artifacts / coverage
+**/TestResults/
+**/coverage/
+**/coverage-report/
+**/.nyc_output/
+**/*.trx
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,128 @@
+:root {
+  /* Light theme (default) */
+  --bg: #f6f7fb;
+  --panel: #ffffff;
+  --panel-2: #f3f5fb;
+  --card: #ffffff;
+  --card-2: #fbfbfe;
+  --text: #4b5563;
+  --text-h: #0b1020;
+  --muted: #6b7280;
+  --border: rgba(17, 24, 39, 0.12);
+  --shadow: rgba(17, 24, 39, 0.12) 0 16px 30px;
+  --shadow-sm: rgba(17, 24, 39, 0.12) 0 8px 18px;
+
+  --accent: #6d28d9;
+  --accent-2: #16a34a;
+  --danger: #dc2626;
+
+  /* Liquid glass tokens */
+  --glass-bg: rgba(255, 255, 255, 0.46);
+  --glass-bg-strong: rgba(255, 255, 255, 0.64);
+  --glass-border: rgba(17, 24, 39, 0.18);
+  --glass-highlight: rgba(255, 255, 255, 0.85);
+  --glass-shadow: rgba(17, 24, 39, 0.12) 0 18px 44px;
+  --glass-shadow-sm: rgba(17, 24, 39, 0.10) 0 10px 22px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(
+      1000px 600px at 15% 5%,
+      rgba(109, 40, 217, 0.10),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px 600px at 95% 15%,
+      rgba(22, 163, 74, 0.08),
+      transparent 55%
+    ),
+    var(--bg);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 28px;
+  letter-spacing: -0.6px;
+  margin: 0;
+}
+h2 {
+  font-size: 20px;
+  line-height: 118%;
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+p {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Dark theme override */
+html[data-theme='dark'] {
+  --bg: #0f1115;
+  --panel: #151821;
+  --panel-2: #1a1f2a;
+  --card: #1a1f29;
+  --card-2: #171b24;
+  --text: #aeb6c5;
+  --text-h: #eef2ff;
+  --muted: #7f889a;
+  --border: rgba(255, 255, 255, 0.08);
+  --shadow: rgba(0, 0, 0, 0.35) 0 12px 24px;
+  --shadow-sm: rgba(0, 0, 0, 0.35) 0 6px 14px;
+
+  --accent: #8b5cf6;
+  --accent-2: #22c55e;
+  --danger: #ef4444;
+
+  /* Liquid glass tokens */
+  --glass-bg: rgba(21, 24, 33, 0.36);
+  --glass-bg-strong: rgba(21, 24, 33, 0.56);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: rgba(255, 255, 255, 0.12);
+  --glass-shadow: rgba(0, 0, 0, 0.52) 0 18px 46px;
+  --glass-shadow-sm: rgba(0, 0, 0, 0.46) 0 12px 26px;
+
+  color-scheme: dark;
+}
